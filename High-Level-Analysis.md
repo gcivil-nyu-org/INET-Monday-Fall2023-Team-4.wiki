@@ -35,10 +35,6 @@ A user should be able to create and manage an account for our application. The c
 ## Library Information Management
 The application should provide the detailed information about the NYC and NYU libraries available to our users. This information should include: library name, address, hours of operation, etc. Any user identified as a librarian should be able to update the library details and/or notify others of any changes. 
 
-**Developer**
-
-* As a developer on the Check Out team, we need to condense the data of the public libraries from the following datasets on the Brooklyn and Queens boroughs (https://data.cityofnewyork.us/Recreation/BPL-Branches/xmzf-uf2w and https://data.cityofnewyork.us/Education/Queens-Library-Branches/kh3d-xhq7), as well as collect the information from all the NYU libraries. This data will be important to displaying to all of the library information in the application. 
-
 **Library Administrator**
 
 * As a library administrator, I want to be able to view and update my library’s details. To prevent accidental and unwanted updates, I would need to key in my password again for any changes made. 
