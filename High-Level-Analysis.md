@@ -2,13 +2,13 @@
 <img width="621" alt="Screenshot 2023-09-30 at 10 08 50 AM" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/2582d980-9a15-4ba5-9944-0d20291febfa">
 
 # Users
-Our users have a great passion for reading and their local communities. There are four major users we can identify:
+All of our users have a great passion for reading and their local communities. There are four major users we can identify:
 * Librarians
 * Avid readers/Book club organizers
 * Causal readers
 * New York University students.
 
-For the most part, all users would have the same functionality of creating new book clubs and subscribing/unsubscribing to existing book clubs. However, the librarians would be viewed as administrators of the NYC public libraries on our application. As such, they would be able to update their libraries' information. Also, NYU students will be the only ones with access to the university libraries on our application. 
+For the most part, all users would have the same functionality of creating new book clubs and subscribing/unsubscribing to existing book clubs. However, the librarians would be viewed as administrators of the NYC public libraries on our application. As such, they would be able to update their libraries' information. Also, NYU students will be the only ones with access to the university libraries on our application. Users do not have to join our application with the intention of becoming a book club organizer but those who do create a book club on our application will be see as the administrator of the club. 
 
 # Epics
 ## Account registration and management
