@@ -2,6 +2,12 @@
 <img width="621" alt="Screenshot 2023-09-30 at 10 08 50 AM" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/2582d980-9a15-4ba5-9944-0d20291febfa">
 
 # Users and Personas
+Our users have a great passion for reading and their local communities. There are four major users we can identify:
+* Librarians
+* Avid readers/Book club organizers
+* Causal readers
+* New York University students.
+For the most part, all users would have the same functionality of creating new book clubs and subscribing/unsubscribing to existing book clubs. However, the librarians would be viewed as administrators of the NYC public libraries on our application. They would be able to updated their libraries' information. Also, NYU students will be the only ones with access to the university libraries on our application. 
 
 # Epics
 ## Account registration and management
@@ -32,7 +38,7 @@ The application should provide the detailed information about the NYC and NYU li
 
 As a developer on the Check Out team, we need to condense the data of the public libraries from the following datasets on the Brooklyn and Queens boroughs (https://data.cityofnewyork.us/Recreation/BPL-Branches/xmzf-uf2w and https://data.cityofnewyork.us/Education/Queens-Library-Branches/kh3d-xhq7), as well as collect the information from all the NYU libraries. This data will be important to displaying to all of the library information in the application. 
 
-**Library Administrator **
+**Library Administrator**
 
 * As a library administrator, I want to be able to view and update my library’s details. To prevent accidental and unwanted updates, I would need to key in my password again for any changes made. 
 * As a library administrator, I would like to notify all book clubs hosted at the library of any one time change in hours of operation. In the event of an emergency or inclement weather, the clubs would not have to meet at the library. 
