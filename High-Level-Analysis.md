@@ -8,7 +8,7 @@ Our users have a great passion for reading and their local communities. There ar
 * Causal readers
 * New York University students.
 
-For the most part, all users would have the same functionality of creating new book clubs and subscribing/unsubscribing to existing book clubs. However, the librarians would be viewed as administrators of the NYC public libraries on our application. They would be able to updated their libraries' information. Also, NYU students will be the only ones with access to the university libraries on our application. 
+For the most part, all users would have the same functionality of creating new book clubs and subscribing/unsubscribing to existing book clubs. However, the librarians would be viewed as administrators of the NYC public libraries on our application. As such, they would be able to update their libraries' information. Also, NYU students will be the only ones with access to the university libraries on our application. 
 
 # Epics
 ## Account registration and management
@@ -37,12 +37,11 @@ The application should provide the detailed information about the NYC and NYU li
 
 **Developer**
 
-As a developer on the Check Out team, we need to condense the data of the public libraries from the following datasets on the Brooklyn and Queens boroughs (https://data.cityofnewyork.us/Recreation/BPL-Branches/xmzf-uf2w and https://data.cityofnewyork.us/Education/Queens-Library-Branches/kh3d-xhq7), as well as collect the information from all the NYU libraries. This data will be important to displaying to all of the library information in the application. 
+* As a developer on the Check Out team, we need to condense the data of the public libraries from the following datasets on the Brooklyn and Queens boroughs (https://data.cityofnewyork.us/Recreation/BPL-Branches/xmzf-uf2w and https://data.cityofnewyork.us/Education/Queens-Library-Branches/kh3d-xhq7), as well as collect the information from all the NYU libraries. This data will be important to displaying to all of the library information in the application. 
 
 **Library Administrator**
 
 * As a library administrator, I want to be able to view and update my library’s details. To prevent accidental and unwanted updates, I would need to key in my password again for any changes made. 
-* As a library administrator, I would like to notify all book clubs hosted at the library of any one time change in hours of operation. In the event of an emergency or inclement weather, the clubs would not have to meet at the library. 
 
 **Casual/General User**
 
@@ -60,7 +59,6 @@ After creating an account, a user should be able to create a book club and/or in
 * As a book club organizer, I want to be able to assign administrative rights of a book club that I’m administrator of to another user (can be a non-subscriber).
 * As a book club organizer, I want to ensure that I would not be able to remove myself as the administrator of the book club if there are no other administrators.
 * As a book club organizer, I want to be able to view and update weekly/monthly book selections of my book club. 
-* As a book club organizer, I would like to notify the club of any meeting cancellation. In the event of an emergency or inclement weather, the club would not have to meet at the library. 
 * As a book club organizer, I would like the option to privatize my book club so that the book club information is not pulized to everyone on the application. 
 
 
@@ -69,7 +67,6 @@ After creating an account, a user should be able to create a book club and/or in
 * As a general user, I would like to see/read all available book clubs hosted at a particular library so that I can subscribe to any of the ones I find interesting. 
 * As a general reader, I want to be able to accept or decline the assignment of the admin role of a book club. If I accept the role while I am not a current member, I will automatically be subscribed.
 * As a general reader, I want to be able to view my book clubs’ weekly/monthly pick. 
-* As a general reader, I want to be notified of my book clubs’ weekly/monthly selections every time it is updated. 
 * As a casual reader, I want to be able to subscribe to any book club of my choice so that I’m kept up to date with the club. 
 * As a casual reader, I want to be able to unsubscribe from any book club that I’m no longer interested in so that my feed is not cluttered with notifications that don’t pertain to me. 
 * As a general user, I would like to turn off information notifications for specific clubs so that I am not disturbed.
@@ -88,8 +85,16 @@ After creating an account, a user should be able to create a book club and/or in
 ## Connecting Users
 After creating an account, a user should be able to socialize on our application. The detailed features will make our application stand out and more immersive. 
 
+**Library Administrator** 
+* As a library administrator, I would like to notify all book clubs hosted at the library of any one time change in hours of operation. In the event of an emergency or inclement weather, the clubs would not have to meet at the library. 
+
+**Book Club Organizer**
+* As a book club organizer, I would like to notify the club of any meeting cancellation. In the event of an emergency or inclement weather, the club would not have to meet at the library. 
 * As a book club organizer, I want to be able to make chat-wide announcements to all subscribers. 
 * As a book club organizer, I want to be able to remove members from the chat if they are not adhering to the guidelines. 
+
+**Casual/General User**
+* As a general reader, I want to be notified of my book clubs’ weekly/monthly selections every time it is updated. 
 * As a general reader, I want to be able to connect to other members of the same book club via a group chat.
 * As a librarian I want to be able to broadcast a message to all book club groups of an important message.
 
