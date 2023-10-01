@@ -12,7 +12,7 @@ For the most part, all users would have the same functionality of creating new b
 
 # Epics
 ## Account registration and management
-A user should be able to create and manage an account for our application. The creation of an account will allow the user to interact with the libraries and book clubs. Without an account, a user would only be able to READ the library/book club information. 
+_A user should be able to create and manage an account for our application. The creation of an account will allow the user to interact with the libraries and book clubs. Without an account, a user would only be able to READ the library/book club information. _
 
 **General User**
 
@@ -33,7 +33,7 @@ A user should be able to create and manage an account for our application. The c
 * As an NYU student, I should be able to use my university email to access the university libraries on the application. 
 
 ## Library Information Management
-The application should provide the detailed information about the NYC and NYU libraries available to our users. This information should include: library name, address, hours of operation, etc. Any user identified as a librarian should be able to update the library details and/or notify others of any changes. 
+_The application should provide the detailed information about the NYC and NYU libraries available to our users. This information should include: library name, address, hours of operation, etc. Any user identified as a librarian should be able to update the library details and/or notify others of any changes. _
 
 **Library Administrator**
 
@@ -45,7 +45,7 @@ The application should provide the detailed information about the NYC and NYU li
 
 
 ## Book Club Organization 
-After creating an account, a user should be able to create a book club and/or interact (i.e. subscribe or unsubscribe) with already existing book clubs on our application. 
+_After creating an account, a user should be able to create a book club and/or interact (i.e. subscribe or unsubscribe) with already existing book clubs on our application._ 
 	
 **Book Club Organizer**
 
@@ -79,7 +79,7 @@ After creating an account, a user should be able to create a book club and/or in
 * As a NYU student, I want to be able to create a book club hosted at any one of the NYU libraries. 
 
 ## Connecting Users
-After creating an account, a user should be able to socialize on our application. The detailed features will make our application stand out and more immersive. 
+_After creating an account, a user should be able to socialize on our application. The detailed features will make our application stand out and more immersive. _
 
 **Library Administrator** 
 * As a library administrator, I would like to notify all book clubs hosted at the library of any one time change in hours of operation. In the event of an emergency or inclement weather, the clubs would not have to meet at the library. 
