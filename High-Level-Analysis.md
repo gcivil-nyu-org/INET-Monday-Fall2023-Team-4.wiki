@@ -12,7 +12,7 @@ For the most part, all users would have the same functionality of creating new b
 
 # Epics
 ## Account registration and management
-_A user should be able to create and manage an account for our application. The creation of an account will allow the user to interact with the libraries and book clubs. Without an account, a user would only be able to READ the library/book club information. _
+_A user should be able to create and manage an account for our application. The creation of an account will allow the user to interact with the libraries and book clubs. Without an account, a user would only be able to READ the library/book club information._
 
 **General User**
 
