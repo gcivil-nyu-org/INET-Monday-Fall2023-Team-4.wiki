@@ -1,4 +1,6 @@
 # Analysis Diagram
+<img width="368" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/1bba4c64-05d0-46ef-aa96-0ac9ba3e4722">
+
 <img width="621" alt="Screenshot 2023-09-30 at 10 08 50 AM" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/2582d980-9a15-4ba5-9944-0d20291febfa">
 
 # Users
