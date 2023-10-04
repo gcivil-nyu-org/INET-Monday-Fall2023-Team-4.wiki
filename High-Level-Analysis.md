@@ -11,11 +11,10 @@ Figure 2. First attempt of our high level analysis diagram.
 # Users
 All of our users have a great passion for reading and their local communities. There are four major users we can identify:
 * Librarians
-* Avid readers/Book club organizers
-* Causal readers
-* New York University students.
+* Avid readers/Book club member (either organizer or subscriber)
+* New York University students (subset of book club member).
 
-For the most part, all users would have the same functionality of creating new book clubs and subscribing/unsubscribing to existing book clubs. However, the librarians would be viewed as administrators of the NYC public libraries on our application. As such, they would be able to update their libraries' information. Also, NYU students will be the only ones with access to the university libraries on our application. Users do not have to join our application with the intention of becoming a book club organizer but those who do create a book club on our application will be see as the administrator of the club. 
+For the most part, all users would have the same functionality of creating new book clubs and subscribing/unsubscribing to existing book clubs. However, the librarians would be viewed as administrators of the NYC public libraries on our application. As such, they would be able to update their libraries' information. Also, NYU students will be the only ones with access to the university libraries on our application. Users do not have to join our application with the intention of becoming a book club organizer but those who do create a book club on our application will be seen as the administrator of the club. 
 
 # Epics
 ## Account registration and management
