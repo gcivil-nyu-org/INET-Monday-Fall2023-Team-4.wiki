@@ -1,6 +1,6 @@
 # Analysis Diagram
 
-<img width="368" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/1bba4c64-05d0-46ef-aa96-0ac9ba3e4722">
+<img width="367" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/72a5f00c-667e-4b48-901a-f436387017f4">
 
 Figure 1. Revised and most up-to date analysis diagram. 
 
