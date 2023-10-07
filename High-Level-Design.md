@@ -1,6 +1,6 @@
 ## Personalized Dashboard
 
-<img width="786" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/87acd0b9-d7ed-4ad9-8962-8187802b081f">
+<img width="752" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/ac276900-6745-4e17-bd28-432eaf09a42e">
 
 
 ## Viewing Libraries
