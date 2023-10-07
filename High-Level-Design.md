@@ -1,5 +1,20 @@
 ## Personalized Dashboard
 
+<img width="786" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/87acd0b9-d7ed-4ad9-8962-8187802b081f">
+
+
 ## Viewing Libraries
 
+<img width="590" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/0979a7d7-932d-4ea8-8d07-f45d9282f418">
+
+<img width="589" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/b9cb100b-8e54-451e-a609-894cfc70f2c1">
+
+
 ## Book Club Subscription 
+
+<img width="628" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/1373453f-b978-427c-9b31-c22c4ede6f84">
+
+<img width="625" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-4/assets/21690641/b3a43a53-29ef-490f-b5d1-aa7639bf1220">
+
+
+
